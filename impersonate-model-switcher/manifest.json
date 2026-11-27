@@ -1,0 +1,10 @@
+{
+  "display_name": "Impersonate Model Switcher",
+  "loading_order": 50,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Community",
+  "version": "0.6.4"
+}
